@@ -1,0 +1,96 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/front-range.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/miso-salmon.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/green-chile-pork.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/steak-kimchi.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/tofu-soba.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/hot-honey.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/stew.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/potatoes.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/chips.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/agua-fresca.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cookie.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/line.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/prep.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}

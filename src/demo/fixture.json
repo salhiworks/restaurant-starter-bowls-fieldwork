@@ -1,0 +1,1744 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Denver",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "ca170297-9354-4c0f-9dac-3e1be967646b",
+        "name": "Build your own",
+        "items": [
+          {
+            "id": "8fa40acf-a252-4efb-a11a-6fbf4c8233c0",
+            "name": "Build your own bowl",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "653fe296-624b-437f-90f1-02ceccc8fef5",
+              "408278f1-cbc7-41e0-89bc-5529f9846e41",
+              "e65e9029-998d-4ddc-a560-5b3e35000ec9",
+              "e5378976-eb5b-4a06-806d-d9b2138c253e",
+              "971cad82-e0f5-417d-bf2a-42edf6bae2c3"
+            ],
+            "variants": [
+              {
+                "id": "95c48d5f-607a-4718-ad70-2d41dc2a122b",
+                "name": "Regular",
+                "price": 1195,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "df447716-c829-42a5-bb60-63da24b37da9",
+                "name": "Large",
+                "price": 1495,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.615Z",
+            "categoryId": "ca170297-9354-4c0f-9dac-3e1be967646b",
+            "description": "Start with a base, finish with a sauce. Every choice is priced as you make it.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e96172e6-eaa8-4911-b2aa-a5e0596c2b81",
+            "name": "Little bowl",
+            "image": null,
+            "price": 775,
+            "visible": true,
+            "groupIds": [
+              "653fe296-624b-437f-90f1-02ceccc8fef5",
+              "408278f1-cbc7-41e0-89bc-5529f9846e41",
+              "92c1bd6c-62ce-4924-8750-9ab697c5ac67",
+              "463ed1df-8fe2-408f-bc43-d830b68b252a"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.653Z",
+            "categoryId": "ca170297-9354-4c0f-9dac-3e1be967646b",
+            "description": "A smaller bowl for ages ten and under: a base, a protein, two toppings and a mild sauce.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:46:21.579Z",
+        "description": "Five sections, filled in the order the line builds them: a base, a protein, up to four toppings, a crunch and a sauce."
+      },
+      {
+        "id": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+        "name": "Field bowls",
+        "items": [
+          {
+            "id": "e74ac7e8-9c73-4700-b9b2-8fef50fe35a5",
+            "name": "Front Range",
+            "image": "photos/front-range.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "173388a4-5fa7-4150-8d2f-b4eebb1a5568",
+                "name": "Regular",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "5c8a5b26-9ddb-40b0-ae2f-ce53c4ca43df",
+                "name": "Large",
+                "price": 1695,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.669Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Chile-lime chicken on brown rice with charred corn, black beans, pickled red onion, cotija, tortilla strips and chipotle crema.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "072fed20-f552-4a37-8782-98c411e0cfda",
+            "name": "Miso Salmon",
+            "image": "photos/miso-salmon.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "4d0e77ae-8b15-4970-950c-c62857f23e69",
+                "name": "Regular",
+                "price": 1695,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "1945e051-a5db-49a5-a11a-9b991a9aa0d3",
+                "name": "Large",
+                "price": 1995,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.678Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Miso-glazed salmon on coconut jasmine rice with cucumber, edamame, shaved radish, furikake and sesame ginger.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "32f628d0-d531-47e7-9266-2fc4fdc95cac",
+            "name": "Green Chile Pork",
+            "image": "photos/green-chile-pork.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "40902331-3b38-4c6b-9080-e215421ec658",
+                "name": "Regular",
+                "price": 1495,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "35f4f847-be00-4406-a407-6879466ad1df",
+                "name": "Large",
+                "price": 1795,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.688Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Slow-cooked pork in Pueblo green chile on half rice, half kale, with roasted sweet potato, pickled red onion, pepitas and salsa verde.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c3596144-ac22-4c28-bc00-debcf489baf8",
+            "name": "Steak & Kimchi",
+            "image": "photos/steak-kimchi.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "66d49a1e-e9f9-473a-b7d8-d5bce34a5a78",
+                "name": "Regular",
+                "price": 1645,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0f135300-76f3-4531-9063-6e002b1476d7",
+                "name": "Large",
+                "price": 1945,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.697Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Grilled flank steak on brown rice with kimchi, cucumber, a jammy egg, crispy shallots and sesame ginger.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7f179d8e-f630-476a-9de8-93cae79b7aa2",
+            "name": "Crispy Tofu Soba",
+            "image": "photos/tofu-soba.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "6764a4de-0f83-4a23-8d79-f9cf710ef65a",
+                "name": "Regular",
+                "price": 1395,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "62df9ae6-f721-479e-be2e-953e5cc3c923",
+                "name": "Large",
+                "price": 1695,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.707Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Cold soba noodles with crispy tofu, roasted broccoli, edamame, shaved radish, sesame and miso tahini.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8bc95ef8-ee5e-4b6d-b4f2-a637ddcbe6fb",
+            "name": "Hot Honey Chicken",
+            "image": "photos/hot-honey.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+              "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+              "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b"
+            ],
+            "variants": [
+              {
+                "id": "aa355514-bc96-4fe0-adeb-ce88da7ddf5e",
+                "name": "Regular",
+                "price": 1445,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "17f4ed01-b14a-4e4d-818c-7949435d0832",
+                "name": "Large",
+                "price": 1745,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.716Z",
+            "categoryId": "c283782a-eb01-4762-861b-b5ecd0ca8034",
+            "description": "Chile-lime chicken with hot honey over little gem, charred corn, shaved radish, pepitas and cilantro-lime yogurt.",
+            "dietaryTags": [
+              "gluten_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:46:21.586Z",
+        "description": "Our own combinations, built the same way. Swap the base or add to any of them."
+      },
+      {
+        "id": "65cd96d7-53f4-477f-8c98-677e0164ed3d",
+        "name": "Sides & stew",
+        "items": [
+          {
+            "id": "aa1e810b-fe66-4f6c-9c72-b67a6ec30f8e",
+            "name": "Green chile stew",
+            "image": "photos/stew.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "36fd5bee-467f-49de-986d-e170ca7de105"
+            ],
+            "variants": [
+              {
+                "id": "1d674c96-6afc-4cfd-9c6a-76b7db9bce05",
+                "name": "Cup",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ba1e1642-0de8-4add-ab25-561b5771659a",
+                "name": "Bowl",
+                "price": 850,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.724Z",
+            "categoryId": "65cd96d7-53f4-477f-8c98-677e0164ed3d",
+            "description": "Pork shoulder, Pueblo green chiles and hominy, simmered all morning. It has some heat.",
+            "dietaryTags": [
+              "gluten_free",
+              "spicy"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "71b16565-e16b-4139-9d9c-856afea3175c",
+            "name": "Smashed potatoes",
+            "image": "photos/potatoes.jpg",
+            "price": 650,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.741Z",
+            "categoryId": "65cd96d7-53f4-477f-8c98-677e0164ed3d",
+            "description": "Little potatoes boiled, smashed flat and roasted until the edges crackle, with chipotle crema.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "44a3be3d-569e-4f26-9eaa-27a3aeb8a6e9",
+            "name": "Chips & salsa verde",
+            "image": "photos/chips.jpg",
+            "price": 475,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.770Z",
+            "categoryId": "65cd96d7-53f4-477f-8c98-677e0164ed3d",
+            "description": "Corn tortilla chips, fried here, with roasted tomatillo salsa.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "611bab6f-e446-4051-b127-a0ccd254dd56",
+            "name": "Jammy eggs",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T15:46:21.907Z",
+            "categoryId": "65cd96d7-53f4-477f-8c98-677e0164ed3d",
+            "description": "Two soft-set eggs with furikake and a little chili crisp.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:46:21.592Z",
+        "description": "The stew changes with the season. Chips are fried in rice bran oil, nothing else goes in that fryer."
+      },
+      {
+        "id": "922ee26c-ea17-4ac9-b4af-f90c7cfbacd2",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "31ef1676-fdd9-466c-b83d-281bc94f7f26",
+            "name": "Agua fresca",
+            "image": "photos/agua-fresca.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "2a7dabe9-73b8-4cb5-91a8-80ad755c375d"
+            ],
+            "variants": [
+              {
+                "id": "f8388431-70a0-4a9b-8935-3ac796d670a7",
+                "name": "Regular",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c4991a72-574e-4478-a92d-44bc0c690209",
+                "name": "Large",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.786Z",
+            "categoryId": "922ee26c-ea17-4ac9-b4af-f90c7cfbacd2",
+            "description": "Fresh fruit, water and a little cane sugar, blended here every morning.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b76a847a-cb57-4526-b831-09340de53c0d",
+            "name": "Cold brew",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.805Z",
+            "categoryId": "922ee26c-ea17-4ac9-b4af-f90c7cfbacd2",
+            "description": "Black, over ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "00982d09-cd55-4d64-ba9c-2f553a52527a",
+            "name": "Iced hibiscus tea",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.811Z",
+            "categoryId": "922ee26c-ea17-4ac9-b4af-f90c7cfbacd2",
+            "description": "Unsweetened. Ask for a splash of agave.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "86632e9b-0022-4255-98bb-c9ec23f2d1bc",
+            "name": "Bottled water",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.817Z",
+            "categoryId": "922ee26c-ea17-4ac9-b4af-f90c7cfbacd2",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:46:21.597Z",
+        "description": "Aguas frescas are blended every morning from whole fruit."
+      },
+      {
+        "id": "0cc03649-9716-4d0c-a650-e40f635b18ad",
+        "name": "Something sweet",
+        "items": [
+          {
+            "id": "8189e1e9-9a04-43ef-9656-dd1f4115bdf2",
+            "name": "Brown butter cookie",
+            "image": "photos/cookie.jpg",
+            "price": 375,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.824Z",
+            "categoryId": "0cc03649-9716-4d0c-a650-e40f635b18ad",
+            "description": "Chocolate chunks, brown butter and flaky salt. Baked through the afternoon.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2ba62bfa-44ad-4e95-8aa1-b0b83788a501",
+            "name": "Coconut rice pudding",
+            "image": null,
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T15:46:21.831Z",
+            "categoryId": "0cc03649-9716-4d0c-a650-e40f635b18ad",
+            "description": "Jasmine rice slow-cooked in coconut milk, with mango and lime zest.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T15:46:21.603Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 3,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T07:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "a7b76c0b-3ca8-4b35-ab92-b7e49ef1cb22",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "1d4b0446-7293-4485-b5be-52c5c16622b6",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 225,
+            "availableAgainAt": null
+          },
+          {
+            "id": "53d54710-27ed-457d-b3e4-d86d18eaef78",
+            "name": "Jammy egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0e50e0b9-e04d-40af-b2ea-d65e03aa1c76",
+            "name": "Extra protein",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "de31c47a-d472-4fb4-8366-d50726ecbcec",
+            "name": "Extra sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "670fc1c7-5190-4fd6-a7a1-4884775e6018",
+            "name": "Crispy shallots",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.554Z",
+        "description": ""
+      },
+      {
+        "id": "653fe296-624b-437f-90f1-02ceccc8fef5",
+        "max": 1,
+        "min": 1,
+        "name": "Base",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "cda329c1-a370-4dfc-a5a3-e20906c4da9a",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ab0eb108-7b07-4630-ae04-7dea656a663f",
+            "name": "Coconut jasmine rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0c22f786-d3c1-4b3b-a203-3e44b9a88492",
+            "name": "Chopped kale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ffa35aa0-9b58-4e3c-951f-ebf4a0ac7325",
+            "name": "Little gem lettuce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2cd4be07-209a-4947-8576-1bc2ceb210cd",
+            "name": "Cold soba noodles",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "540ea739-15e8-42c4-850c-02bd13c37e26",
+            "name": "Half rice, half kale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.453Z",
+        "description": ""
+      },
+      {
+        "id": "e5378976-eb5b-4a06-806d-d9b2138c253e",
+        "max": 2,
+        "min": 0,
+        "name": "Crunch",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "07d17579-4d08-4a72-b36c-4d1c2b962a15",
+            "name": "Toasted pepitas",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "73566fb6-da82-4a95-9ebb-b87b1527b32f",
+            "name": "Crispy shallots",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "39b2646b-8ecd-4178-8351-a7c4615c69fd",
+            "name": "Tortilla strips",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "27700945-fa9d-4ef5-840f-fc49a29cb649",
+            "name": "Furikake",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0d12bac6-658c-4f5f-af99-00c2d1c7f8c9",
+            "name": "Toasted almonds",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.504Z",
+        "description": ""
+      },
+      {
+        "id": "2a7dabe9-73b8-4cb5-91a8-80ad755c375d",
+        "max": 1,
+        "min": 1,
+        "name": "Flavor",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "5fc7b72e-59d2-423b-9c28-8df53980f22a",
+            "name": "Watermelon-mint",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "11c51de4-5767-42ad-9d75-0cab509bf05f",
+            "name": "Hibiscus-lime",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "df5b4a4e-22d6-4b94-83c1-c933271566df",
+            "name": "Cucumber-jalapeño",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.573Z",
+        "description": ""
+      },
+      {
+        "id": "40ddc22d-53ec-4aa8-82c4-3dd91f20b70b",
+        "max": 3,
+        "min": 0,
+        "name": "Leave off",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "a111ab84-d4a9-424a-b791-c88ca23e35b6",
+            "name": "No onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d87032c1-ff80-41b2-aec5-745fdbcb105f",
+            "name": "No cheese",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "854b13ee-25ca-4155-b353-00a716b6b878",
+            "name": "No nuts or seeds",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ad2dedd7-2769-4aea-bff3-70be6adce9d0",
+            "name": "No cilantro",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.560Z",
+        "description": ""
+      },
+      {
+        "id": "36fd5bee-467f-49de-986d-e170ca7de105",
+        "max": 2,
+        "min": 0,
+        "name": "On top",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "0cb68e38-cdbb-48b7-9121-8daf358142d3",
+            "name": "Cotija",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9e440a87-0f7d-4b42-812f-d3e1e4a7fb67",
+            "name": "Tortilla strips",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d70b0171-ee45-4de0-b5b8-a8029b5725ed",
+            "name": "Pickled red onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.566Z",
+        "description": ""
+      },
+      {
+        "id": "408278f1-cbc7-41e0-89bc-5529f9846e41",
+        "max": 1,
+        "min": 1,
+        "name": "Protein",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "efc5861a-145f-43df-bac3-10855026be5d",
+            "name": "Chile-lime chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8da26507-4a27-409a-b321-c3e40456e80b",
+            "name": "Grilled flank steak",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "adf0bcd9-54b5-48cf-bf9c-cf8b049e69ff",
+            "name": "Miso-glazed salmon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 375,
+            "availableAgainAt": null
+          },
+          {
+            "id": "adffe1bf-b421-4597-b53b-68ce27ae21e5",
+            "name": "Green chile pork",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0406e2ab-7225-471f-a8a1-d4ab8a8f10ab",
+            "name": "Crispy tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d94f613c-19f1-4e01-8993-c053fd110759",
+            "name": "Spiced chickpeas",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.484Z",
+        "description": ""
+      },
+      {
+        "id": "463ed1df-8fe2-408f-bc43-d830b68b252a",
+        "max": 1,
+        "min": 0,
+        "name": "Sauce",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "8adf1b90-55c7-4d31-b723-7a0236d6c5f2",
+            "name": "Chipotle crema",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a5af5e1d-c080-407e-b1ed-ce646c200714",
+            "name": "Sesame ginger",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1ff93bdd-1cdd-4a8a-93b9-7c55927d5c58",
+            "name": "Cilantro-lime yogurt",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.534Z",
+        "description": "Or none at all."
+      },
+      {
+        "id": "971cad82-e0f5-417d-bf2a-42edf6bae2c3",
+        "max": 2,
+        "min": 1,
+        "name": "Sauce",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "23531340-388e-49bb-bb73-d103d87f97af",
+            "name": "Chipotle crema",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5e7c7a87-8393-4a9d-acc0-195ebb09e6ab",
+            "name": "Miso tahini",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "19677fab-5473-4734-bf29-0e27642bc894",
+            "name": "Sesame ginger",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "65ac8621-adb7-4f9e-b5b8-8eef49f4ea6f",
+            "name": "Salsa verde",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6fcbf446-5211-4e2e-975c-768139504b5f",
+            "name": "Cilantro-lime yogurt",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "95aa105a-b325-4e9d-b786-0f9da34207ad",
+            "name": "Hot honey",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.518Z",
+        "description": "Want it on the side? Say so in the note."
+      },
+      {
+        "id": "9544a56a-8cf8-44c5-a287-0a7b5c6be279",
+        "max": 1,
+        "min": 0,
+        "name": "Swap the base",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "fc5d4777-6edc-4f66-af83-586bbd0aa67b",
+            "name": "Brown rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "bc89ed3c-17f1-46dd-b27c-77ad16205aea",
+            "name": "Coconut jasmine rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "82bf9a55-8832-4acb-b5ce-b36946508d40",
+            "name": "Chopped kale",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1b972bdc-7c34-4c86-9c2a-85955a988885",
+            "name": "Cold soba noodles",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.541Z",
+        "description": "Each bowl comes on the base in its description."
+      },
+      {
+        "id": "e65e9029-998d-4ddc-a560-5b3e35000ec9",
+        "max": 4,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "cba435c7-830b-4405-b62b-edbb6fc4c279",
+            "name": "Roasted sweet potato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e2e4e958-1d2f-46d5-86d2-19be21463171",
+            "name": "Charred corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "83e12f4a-5983-4d33-8f2b-a47f70097446",
+            "name": "Pickled red onion",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "daeb23af-65db-4d39-ba2f-96e35d819fd2",
+            "name": "Shaved radish",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d97c2f34-bb8a-4ac9-9bce-6b12be5b4e71",
+            "name": "Cucumber",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2fb78e6d-a41a-4bfd-bdc2-2d0eee052fe1",
+            "name": "Black beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4a89c16f-4879-41a0-9f1d-70fb05ab18cd",
+            "name": "Roasted broccoli",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f6621f1b-9849-4b07-be57-95cc49d93077",
+            "name": "Kimchi",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b0e2f246-56f2-46d6-a65d-4f9fa53bfe0b",
+            "name": "Edamame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d0716438-d133-4a2b-8582-90b358395729",
+            "name": "Cotija",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5990fc61-7679-47cd-a282-f3ca37cc77f1",
+            "name": "Jammy egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c1fa87ea-740d-411f-b7de-c45ca57892df",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 225,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.493Z",
+        "description": ""
+      },
+      {
+        "id": "92c1bd6c-62ce-4924-8750-9ab697c5ac67",
+        "max": 2,
+        "min": 0,
+        "name": "Two toppings",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a0d76acb-0dd5-42d6-9d88-69ae58f342d5",
+            "name": "Roasted sweet potato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "084a89dc-a04d-4985-b6e0-2e23657b1205",
+            "name": "Charred corn",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3c065f8f-461d-4d5e-9818-e7c47c77dcd8",
+            "name": "Cucumber",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "009d7556-2804-449e-9ad7-d89c8bfcf221",
+            "name": "Black beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9c29e546-c837-46a8-9339-674816b63c6d",
+            "name": "Edamame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2f41e117-886d-4a2c-8a80-fec11ee7f9fe",
+            "name": "Cotija",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.526Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Fieldwork Bowls",
+    "phone": "+13035550148",
+    "email": "hello@fieldwork-bowls.example",
+    "addressLine1": "2045 Junction Row",
+    "addressLine2": null,
+    "locality": "Boulder",
+    "region": "CO",
+    "postcode": "80302",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Denver",
+    "taxMode": "exclusive",
+    "taxRatePpm": 90450,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 30,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "10:30",
+          "closes": "21:00",
+          "weekday": 1
+        },
+        {
+          "opens": "10:30",
+          "closes": "21:00",
+          "weekday": 2
+        },
+        {
+          "opens": "10:30",
+          "closes": "21:00",
+          "weekday": 3
+        },
+        {
+          "opens": "10:30",
+          "closes": "21:00",
+          "weekday": 4
+        },
+        {
+          "opens": "10:30",
+          "closes": "21:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:00",
+          "closes": "21:30",
+          "weekday": 6
+        },
+        {
+          "opens": "11:00",
+          "closes": "20:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "ee76c1a9-23c0-4416-9880-89480e08c21f",
+        "fee": 249,
+        "name": "Downtown & Whittier",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T15:46:21.391Z"
+      },
+      {
+        "id": "9612a8c2-d6bc-4f60-b364-b91d4abf2ede",
+        "fee": 399,
+        "name": "North Boulder",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "80304"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.401Z"
+      },
+      {
+        "id": "872ead14-1594-436c-9ddc-e69f3768126f",
+        "fee": 449,
+        "name": "Table Mesa",
+        "active": true,
+        "minimum": 2200,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "80305"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.411Z"
+      },
+      {
+        "id": "33c24dcf-5265-4982-9fca-73c6a31bf221",
+        "fee": 599,
+        "name": "Gunbarrel",
+        "active": false,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "80301"
+          }
+        ],
+        "updatedAt": "2026-12-21T15:46:21.417Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

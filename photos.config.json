@@ -1,0 +1,227 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/bowls-fieldwork (see PHOTOS.md). Every photo here was generated with AI on the owner’s Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "1:1",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "A grain bowl from directly above on a dark green table: chile-lime chicken, charred corn, black beans, pickled red onion, cotija and tortilla strips over brown rice, with chipotle crema"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "A grain bowl from directly above on a dark green table, in hard sunlight"
+  },
+  {
+   "name": "front-range",
+   "master": "generated/hero",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Front Range: chile-lime chicken on brown rice with charred corn, black beans, pickled red onion, cotija, tortilla strips and chipotle crema"
+  },
+  {
+   "name": "miso-salmon",
+   "master": "generated/miso-salmon",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Miso Salmon: glazed salmon on coconut rice with cucumber, edamame, shaved radish and furikake"
+  },
+  {
+   "name": "green-chile-pork",
+   "master": "generated/green-chile-pork",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Green Chile Pork: pork in green chile on rice and kale with roasted sweet potato, pickled onion, pepitas and salsa verde"
+  },
+  {
+   "name": "steak-kimchi",
+   "master": "generated/steak-kimchi",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Steak & Kimchi: sliced flank steak on brown rice with kimchi, cucumber, a halved jammy egg and crispy shallots"
+  },
+  {
+   "name": "tofu-soba",
+   "master": "generated/tofu-soba",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Crispy Tofu Soba: cold soba with crispy tofu, roasted broccoli, edamame, radish and miso tahini"
+  },
+  {
+   "name": "hot-honey",
+   "master": "generated/hot-honey",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Hot Honey Chicken: glazed chicken over little gem with charred corn, shaved radish, pepitas and cilantro-lime yogurt"
+  },
+  {
+   "name": "stew",
+   "master": "generated/stew",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A bowl of green chile stew with pork, hominy, cotija and tortilla strips"
+  },
+  {
+   "name": "potatoes",
+   "master": "generated/potatoes",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Smashed potatoes with crackled edges and flaky salt, with chipotle crema"
+  },
+  {
+   "name": "chips",
+   "master": "generated/chips",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Tortilla chips with a small dish of salsa verde"
+  },
+  {
+   "name": "agua-fresca",
+   "master": "generated/agua-fresca",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A glass of watermelon agua fresca over ice with mint, from above"
+  },
+  {
+   "name": "cookie",
+   "master": "generated/cookie",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A brown butter chocolate chunk cookie with flaky salt"
+  },
+  {
+   "name": "line",
+   "master": "generated/line",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "The serving line from above: steel pans of rice, kale, grilled chicken, sweet potato, corn, black beans, pickled onion and more, set into a dark green counter"
+  },
+  {
+   "name": "prep",
+   "master": "generated/prep",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "From above: small white dishes of pickled onion, charred corn, cotija, pepitas, cucumber, radish and chipotle crema on a dark green table"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "The counter: a long dark green plaster front with a birch top and a serving line, birch stools and hard afternoon sun through a tall window"
+  }
+ ]
+}

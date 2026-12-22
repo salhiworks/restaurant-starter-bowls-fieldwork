@@ -9,6 +9,9 @@ code. A few things are set once in the files, before the first deploy.
   sauces, swaps and extras), what is sold out, opening and ordering hours,
   closures, delivery areas, payment methods, tax, pausing orders.** The
   website shows them as the dashboard sets them.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **The bowl's plan follows the menu.** The sections drawn around the hero
   bowl, on the menu and in the builder are the option groups of your
   build-your-own item, in the order you give them in the dashboard, each with

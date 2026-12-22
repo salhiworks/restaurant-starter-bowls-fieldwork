@@ -81,7 +81,42 @@ try {
   // The build-your-own bowl is five groups in the order the line builds it: base, protein,
   // toppings, crunch, sauce. The website draws one section of the bowl per group, in this order,
   // and fills it as the customer chooses. No defaults: every section starts empty.
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'Chipotle crema': ['eggs', 'milk'],
+    'Cilantro-lime yogurt': ['milk'],
+    'Cold soba noodles': ['gluten'],
+    'Cotija': ['milk'],
+    'Crispy shallots': ['gluten'],
+    'Crispy tofu': ['soybeans'],
+    'Edamame': ['soybeans'],
+    'Furikake': ['fish', 'soybeans', 'sesame'],
+    'Jammy egg': ['eggs'],
+    'Kimchi': ['fish'],
+    'Miso tahini': ['soybeans', 'sesame'],
+    'Miso-glazed salmon': ['fish', 'soybeans'],
+    'Sesame ginger': ['soybeans', 'sesame'],
+    'Toasted almonds': ['nuts'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const base = await group({ name: 'Base', min: 1, max: 1, options: [o('Brown rice'), o('Coconut jasmine rice'), o('Chopped kale'), o('Little gem lettuce'), o('Cold soba noodles', 100), o('Half rice, half kale')] });
   const protein = await group({ name: 'Protein', min: 1, max: 1, options: [o('Chile-lime chicken'), o('Grilled flank steak', 300), o('Miso-glazed salmon', 375), o('Green chile pork', 150), o('Crispy tofu'), o('Spiced chickpeas')] });
@@ -107,7 +142,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const SIZES = (r, l) => [v('Regular', r), v('Large', l)];
   const SIG = [swap, add, leave];
   await item({ categoryId: build, name: 'Build your own bowl', description: 'Start with a base, finish with a sauce. Every choice is priced as you make it.', variants: SIZES(1195, 1495), groupIds: [base, protein, toppings, crunch, sauce], ...A(['milk', 'eggs', 'soybeans', 'sesame', 'fish'], ['gluten', 'nuts']), maxQuantity: 10 });
